@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/profile.svg" alt="Prasath Ram · AI and Software Development · M.Sc. Computer Science at Paderborn University, Germany">
+<img width="100%" src="./assets/profile.svg?v=2" alt="Prasath Ram · AI and Software Development · M.Sc. Computer Science at Paderborn University, Germany">
 
 Hi, I’m **Prasath**. I build backend systems and explore how AI behaves outside the lab. My favourite problems bring the two together.
 
