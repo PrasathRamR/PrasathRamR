@@ -1,6 +1,15 @@
 <img width="100%" src="./assets/profile.svg" alt="Prasath Ram · AI and Software Development · M.Sc. Computer Science at Paderborn University, Germany">
 
-Hi, I’m **Prasath**. I’m a computer science master’s student who loves building backend systems and exploring how AI behaves outside the lab.
+Hi, I’m **Prasath**. I build backend systems and explore how AI behaves outside the lab. My favourite problems bring the two together.
+
+### My tech stack
+
+<p align="center">
+  <img src="./assets/languages.svg" width="370" alt="Languages — Python · TypeScript · JavaScript · Rust · SQL">
+  <img src="./assets/ai.svg" width="370" alt="AI &amp; vision — YOLOv8 · MediaPipe · ONNX · Small language models · Qwen">
+  <img src="./assets/backend.svg" width="370" alt="Backend &amp; web — Node.js · Express · FastAPI · REST APIs · Next.js · React">
+  <img src="./assets/data.svg" width="370" alt="Data &amp; infrastructure — MongoDB · PostgreSQL · Redis · Docker · Kubernetes">
+</p>
 
 ### Questions I’m exploring
 
