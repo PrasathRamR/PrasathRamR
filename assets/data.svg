@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="370" height="120" viewBox="0 0 370 120" font-family="Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="368" height="118" rx="13" fill="#0c1629" stroke="#293957"/>
+<g transform="translate(24 14)" fill="none" stroke="#ffb984" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M0 6C0 0 23 0 23 6S0 12 0 6V22C0 28 23 28 23 22V6M0 14C0 20 23 20 23 14"/></g>
+<text x="62" y="35" fill="#ffb984" font-weight="bold" font-size="18">Data &amp; infrastructure</text>
+<g fill="#e1e9fa" font-size="17"><text x="22" y="70">MongoDB · PostgreSQL · Redis</text><text x="22" y="96">Docker · Kubernetes</text></g>
+</svg>
