@@ -1,23 +1,15 @@
-# Hi, I’m Prasath 👋
+<img width="100%" src="./assets/profile.svg" alt="Prasath Ram · AI and Software Development · M.Sc. Computer Science at Paderborn University, Germany">
 
-I’m a **Computer Science master’s student at Paderborn University** in Germany. I love building software and exploring AI, especially small language models and computer vision.
+Hi, I’m **Prasath**. I’m a computer science master’s student who loves building backend systems and exploring how AI behaves outside the lab.
 
-## What I’m curious about
+### Questions I’m exploring
 
-**How much context does a language model actually need to answer a question?** I’m interested in how smaller models can help pick out relevant information and what that means for answer quality and response time.
+**Small language models** &nbsp; / &nbsp; Can a smaller model pick out just enough context for a larger one to answer accurately? I’m curious whether the time saved reading fewer tokens outweighs the time spent choosing them.
 
-I’m also drawn to the software engineering behind AI. What should an application do when a model is unsure? How do we know whether a prediction was useful once the real outcome is in?
+**Computer vision** &nbsp; / &nbsp; When a model is unsure what it sees, how should the software decide whether to try another method or ask for help?
 
-## What I’m building
+[<img width="100%" src="./assets/auction.svg" alt="IPL Auction Engine 2027 · Explore the project on GitHub">](https://github.com/PrasathRamR/ipl-2027-auction-engine)
 
-### [IPL Auction Engine](https://github.com/PrasathRamR/ipl-2027-auction-engine)
+**How high can you bid for a star player and still afford a balanced squad?** That’s the cricket question behind my auction engine. It estimates player prices, checks which squads fit the budget, and records each bid so you can replay the auction after a correction.
 
-One of my favourite ways to explore those questions is through cricket. Imagine your team is one bid away from signing a star player. **Can you afford that last bid and still build a balanced squad?**
-
-The engine brings together three parts of software development I enjoy.
-
-- **Prediction** — Estimate what a player might sell for and flag players likely to go unsold.
-- **Optimization** — Find a squad that fits the remaining budget and roster rules.
-- **Backend engineering** — Record each auction event so the system can replay the bidding history and handle corrections.
-
-I’m always happy to compare notes with people building AI tools, backend systems, or sports analytics software.
+[**Explore the repository →**](https://github.com/PrasathRamR/ipl-2027-auction-engine)
